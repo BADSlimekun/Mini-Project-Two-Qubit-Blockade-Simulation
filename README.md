@@ -27,9 +27,3 @@ H = (Omega/2) sum_i sigma_x^(i) + Delta sum_i |r><r|_i + V |rr><rr|
 ```
 Large `V` lifts `|rr>` -> **blockade** (suppresses double excitation). For a minimal **CZ**, evolve under `H_int = V |rr><rr|` with drive off for `t = pi/V`: only `|rr>` picks up a -1 phase.
 
----
-
-## Talking points
-- Built a **two‑qubit Rydberg blockade** simulator (QuTiP), swept detuning to show suppressed `|rr>` population.
-- Implemented **interaction‑only CZ**; computed **average gate fidelity** vs time.
-- Shipped **Streamlit UI**, reproducible CLI, and **pytest** checks.
